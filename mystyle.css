@@ -42,6 +42,9 @@ header {
 .logo-link img {
     height: 40px;
     width: auto;
+    position: absolute;
+    top: 14px;
+    left: 5%;
 }
 
 .dropdown {
@@ -313,6 +316,48 @@ footer p {
     margin: 0;
 }
 
+.lineup-page {
+    padding: 60px 5%;
+    border-bottom: 2px solid #282828;
+}
+
+.lineup-page h1 {
+    font-size: 40px;
+}
+
+.lineup-box {
+    max-width: none;
+    margin-top: 24px;
+    border: 2px solid #fffdf7;
+    border-radius: 12px;
+    overflow: hidden;
+    background-color: #ff00a9;
+    color: #fffdf7;
+    width: 100%;
+}
+
+.lineup-box img {
+    width: 100%;
+    height: auto;
+}
+
+.focus h2 {
+    font-size: 34px;
+    margin-bottom: 24px;
+    color: #3300d1;  
+
+}
+
+.card.card-magenta {
+    background-color: #ff00a9;
+    color: #ffffff;
+}
+
+.card.card-magenta h3,
+.card.card-magenta p {
+    color: #ffffff;
+}
+
 @media (max-width: 820px) {
     .where-content,
     .program,
@@ -323,5 +368,8 @@ footer p {
     .program .day {
         border-right: 0;
         border-bottom: 2px solid #282828;
+    }
+    .lineup-grid {
+        grid-template-columns: 1fr;
     }
 }
