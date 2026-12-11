@@ -406,14 +406,89 @@ footer p {
 }
 
 .registration-page {
+    position: relative;
+    overflow: hidden;
+    min-height: 520px;
     padding: 60px 5%;
-    border-bottom: 2px solid #282828;
+}
+
+.registration-page::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-image: url("imgs/logo.png");
+    background-size: cover;
+    background-position: center;
+    filter: blur(12px) brightness(0.9);
+    transform: scale(1.15);
+    z-index: 0;
 }
 
 .registration-page h1 {
     font-size: 36px;
     margin-bottom: 24px;
     color: #3300d1;
+}
+
+.registration-page p {
+    font-size: 18px;
+    margin-bottom: 24px;
+    color: #3300d1;
+}
+
+.registration-box {
+    max-width: 640px;
+    margin: 0 auto;
+    padding: 20px;
+    background-color: #ff00a9;
+    border: 2px solid #ffffff;
+    border-radius: 12px;
+}
+.registration-content {
+    position: relative;
+    z-index: 1;
+    max-width: 520px;
+    margin: 0 auto;
+}
+
+.registration-box {
+    margin-top: 24px;
+    padding: 28px;
+    background-color: #ff00a9;
+    border: 2px solid #282828;
+    border-radius: 12px;
+}
+
+.registration-box label {
+    display: block;
+    margin-bottom: 6px;
+    color: #ffff00;
+    font-weight: 700;
+}
+
+.registration-box input {
+    display: block;
+    width: 100%;
+    padding: 10px 12px;
+    margin-bottom: 16px;
+    border: 2px solid #282828;
+    border-radius: 8px;
+    background-color: #fffdf7;
+    color: #282828;
+    box-sizing: border-box;
+}
+
+.registration-box button[type="submit"] {
+    display: block;
+    width: 100%;
+    margin-top: 8px;
+    padding: 12px 18px;
+    background-color: #ff0;
+    color: #282828;
+    border: 2px solid #282828;
+    border-radius: 8px;
+    font-weight: 700;
+    cursor: pointer;
 }
 
 @media (max-width: 820px) {
