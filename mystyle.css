@@ -405,6 +405,17 @@ footer p {
     border-radius: 8px;
 }
 
+.registration-page {
+    padding: 60px 5%;
+    border-bottom: 2px solid #282828;
+}
+
+.registration-page h1 {
+    font-size: 36px;
+    margin-bottom: 24px;
+    color: #3300d1;
+}
+
 @media (max-width: 820px) {
     .where-content,
     .program,

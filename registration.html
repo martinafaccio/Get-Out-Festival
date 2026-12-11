@@ -23,8 +23,31 @@
     </nav>
   </header>
 
-  <section class ="hero">
-    <div class="hero-text">
-      <p class="tag purple">September 2027-Milan</p>
-      <h1>How to register </h1>
-    </div>
+  <section class="registration-page">
+    <h1>Fill in the registration form!</h1>
+
+    <section class="registration-page">
+    <p class="sub">Register to attend the festival and receive your festival pass.</p>
+      <div class="registration-box">
+        <form action="submit_registration.php" method="POST">
+          <label for="name">Full Name:</label>
+          <input type="text" id="name" name="name" required>
+
+          <label for="email">Email Address:</label>
+          <input type="email" id="email" name="email" required>
+
+          <label for="phone">Phone Number:</label>
+          <input type="tel" id="phone" name="phone">
+
+          <button type="submit">Register</button>
+        </form>
+      </div>
+    </section>
+
+  <footer>
+    <p>GET OUT! festival · Milan 2027</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
