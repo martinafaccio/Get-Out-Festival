@@ -7,7 +7,7 @@ body {
 }
 
 html, body {
-  overflow-x: hidden;
+    overflow-x: hidden;
 }
 
 h1, h2, h3 {
@@ -48,53 +48,53 @@ header {
 }
 
 .dropdown {
-  position: relative;
-  display: inline-block;
+    position: relative;
+    display: inline-block;
 }
 
 .drop-btn {
-  padding: 6px 16px;
-  background-color: #ff00a9;
-  color: white;
-  border: 2px solid #282828;
-  border-radius: 999px;
-  font-family: 'Inter', Arial, sans-serif;
-  font-size: 16px;
-  font-weight: 500;
-  cursor: pointer;
+    padding: 6px 16px;
+    background-color: #ff00a9;
+    color: white;
+    border: 2px solid #282828;
+    border-radius: 999px;
+    font-family: 'Inter', Arial, sans-serif;
+    font-size: 16px;
+    font-weight: 500;
+    cursor: pointer;
 }
 
 .drop-btn:hover {
-  background-color: #282828;
+    background-color: #282828;
 }
 
 .dropdown-menu {
-  display: none;
-  position: absolute;
-  top: 100%;
-  right: 0;
-  left: auto;
-  min-width: 170px;
-  margin-top: 6px;
-  padding: 8px;
-  background-color: #ffff00;
-  border: 2px solid #282828;
-  border-radius: 10px;
-  box-shadow: 4px 4px 0 #282828;
-  z-index: 30;
+    display: none;
+    position: absolute;
+    top: 100%;
+    right: 0;
+    left: auto;
+    min-width: 170px;
+    margin-top: 6px;
+    padding: 8px;
+    background-color: #ffff00;
+    border: 2px solid #282828;
+    border-radius: 10px;
+    box-shadow: 4px 4px 0 #282828;
+    z-index: 30;
 }
 
 .dropdown.open .dropdown-menu {
-  display: block;
+    display: block;
 }
 
 .dropdown-menu a {
-  display: block;
-  margin-bottom: 6px;
+    display: block;
+    margin-bottom: 6px;
 }
 
 .dropdown-menu a:last-child {
-  margin-bottom: 0;
+    margin-bottom: 0;
 }
 
 nav {
@@ -128,17 +128,17 @@ nav a:hover {
 }
 
 .hero::before {
-  content: "";
-  position: absolute;
-  inset: 0;
-  width: 100%;
-  height: 100%;
-  background-image: url("imgs/palco.jpeg");
-  background-size: cover;
-  background-position: center;
-  filter: blur(8px) brightness(0.85);
-  transform: scale(1.15);
-  z-index: 0;
+    content: "";
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    background-image: url("imgs/palco.jpeg");
+    background-size: cover;
+    background-position: center;
+    filter: blur(8px) brightness(0.85);
+    transform: scale(1.15);
+    z-index: 0;
 }
 
 .hero-text {
@@ -172,6 +172,8 @@ nav a:hover {
 }
 
 .btn {
+    position: relative;
+    z-index: 5;
     display: inline-block;
     padding: 12px 20px;
     background-color: #ff00a9;
@@ -281,6 +283,7 @@ nav a:hover {
 .focus h2 {
     font-size: 34px;
     margin-bottom: 24px;
+    color: #3300d1;
 }
 
 .cards {
@@ -322,7 +325,9 @@ footer p {
 }
 
 .lineup-page h1 {
-    font-size: 40px;
+    font-size: 36px;
+    margin-bottom: 24px;
+    color: #ff00a9;
 }
 
 .lineup-box {
@@ -341,11 +346,22 @@ footer p {
     height: auto;
 }
 
-.focus h2 {
-    font-size: 34px;
-    margin-bottom: 24px;
-    color: #3300d1;  
+.about-hero {
+    max-width: 820px;
+    margin: 0 auto;
+    padding: 60px 8%;
+    text-align: center;
+}
 
+.about-hero h1 {
+    font-size: 40px;
+    color: #ff00a9;
+}
+
+.about-intro {
+    max-width: 680px;
+    margin: 0 auto;
+    font-size: 18px;
 }
 
 .card.card-magenta {
@@ -358,6 +374,31 @@ footer p {
     color: #ffffff;
 }
 
+.about-photo-section {
+    padding: 50px 5%;
+    border-bottom: 2px solid #282828;
+    background-color: #fffdf7;
+}
+
+.about-photo-box {
+    max-width: 640px;
+    margin: 0 auto;
+    padding: 20px;
+    background-color: #ffffff;
+    border: 2px solid #282828;
+    border-radius: 12px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.about-photo-box img {
+    max-width: 100%;
+    height: auto;
+    margin: 0 auto;
+    border-radius: 8px;
+}
+
 @media (max-width: 820px) {
     .where-content,
     .program,
@@ -368,8 +409,5 @@ footer p {
     .program .day {
         border-right: 0;
         border-bottom: 2px solid #282828;
-    }
-    .lineup-grid {
-        grid-template-columns: 1fr;
     }
 }
