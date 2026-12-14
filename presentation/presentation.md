@@ -126,8 +126,8 @@ author: Martina Faccio
 
 # Links
 
-- Website: <https://martinafaccio.github.io/Get-Out-Festival/>
-- Repository: <https://github.com/martinafaccio/Get-Out-Festival>
+- Repository: <https://martinafaccio.github.io/Get-Out-Festival/>
+- Website: <https://github.com/martinafaccio/Get-Out-Festival>
 
 ---
 

@@ -12,4 +12,9 @@ This is a website for **GET OUT! festival**, a free festival promoted by **GazaF
 - `mystyle.css` – Stylesheet for layout, colors, and typography.
 - `script.js` – Interactive behavior (such as the dropdown menu and cookies).
 - `imgs/` – Images, logo, and media assets.
-- `presentation/` – Presentation files (`presentation.md`, `presentation.css`, `presentation.html`).
+- `presentation/` – Presentation files (`presentation.md`, `presentation.css`, `presentation.html`). 
+
+## Links
+- Repository: <https://martinafaccio.github.io/Get-Out-Festival/>
+- Website: <https://github.com/martinafaccio/Get-Out-Festival>
+- Presentation: https://martinafaccio.github.io/Get-Out-Festival/presentation/presentation.html 
