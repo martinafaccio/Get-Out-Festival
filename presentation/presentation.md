@@ -119,6 +119,8 @@ author: Martina Faccio
 
 - Used AI to help extract the colors from the festival logo and build the site's color palette.
 - Used AI to help spot and fix bugs, syntax issues, and layout mistakes in the code.
+- Used AI to help set up the **Pandoc** (`slidy`) presentation and style it with `presentation.css`.
+- Used AI to help implement the cookie functionality across the website.
 
 ---
 
