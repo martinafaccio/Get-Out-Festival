@@ -19,55 +19,43 @@ if (form) {
   });
 }
 
-function setCookie(name, value, days) {
-  const date = new Date();
-  date.setTime(date.getTime() + days * 24 * 60 * 60 * 1000);
-  document.cookie = name + "=" + encodeURIComponent(value) + "; expires=" + date.toUTCString() + "; path=/";
+function setCookie(cname, cvalue, exdays) {
+  const d = new Date();
+  d.setTime(d.getTime() + (exdays * 24 * 60 * 60 * 1000));
+  let expires = "expires=" + d.toUTCString();
+  document.cookie = cname + "=" + cvalue + ";" + expires + ";path=/";
 }
 
-function getCookie(name) {
-  const nameEQ = name + "=";
-  const parts = document.cookie.split(";");
-  for (let i = 0; i < parts.length; i++) {
-    let c = parts[i];
-    while (c.charAt(0) === " ") {
+function getCookie(cname) {
+  let name = cname + "=";
+  let ca = document.cookie.split(';');
+  for (let i = 0; i < ca.length; i++) {
+    let c = ca[i];
+    while (c.charAt(0) === ' ') {
       c = c.substring(1);
     }
-    if (c.indexOf(nameEQ) === 0) {
-      return decodeURIComponent(c.substring(nameEQ.length));
+    if (c.indexOf(name) === 0) {
+      return c.substring(name.length, c.length);
     }
   }
-  return null;
+  return "";
 }
 
-function saveUserName() {
-  const input = document.getElementById("userNameInput");
-  if (!input) return;
+function checkCookie() {
+  const salutationEl = document.getElementById('salutation');
+  if (!salutationEl) return;
 
-  const name = input.value.trim();
-  if (!name) return;
-
-  setCookie("username", name, 365);
-  checkUserCookie();
-}
-
-function checkUserCookie() {
-  const askBox = document.getElementById("askNameBox");
-  const welcomeBox = document.getElementById("welcomeBackBox");
-  const welcomeText = document.getElementById("welcomeBackText");
-  if (!askBox || !welcomeBox || !welcomeText) return;
-
-  const savedName = getCookie("username");
-
-  if (savedName) {
-    askBox.classList.add("hidden");
-    welcomeText.textContent = "Ciao " + savedName + ", welcome back!";
-    welcomeBox.classList.remove("hidden");
+  console.log("Now, the available cookies are:", document.cookie);
+  let user = getCookie("username");
+  if (user != "" && user != null) {
+    salutationEl.textContent = 'Welcome back, ' + user + '!';
   } else {
-    askBox.classList.remove("hidden");
-    welcomeBox.classList.add("hidden");
+    user = prompt("Welcome to GET OUT! festival! Please enter your name:", "");
+    if (user != "" && user != null) {
+      setCookie("username", user, 30);
+      salutationEl.textContent = 'Welcome, ' + user + '!';
+    }
   }
 }
 
-window.addEventListener("DOMContentLoaded", checkUserCookie);
-
+setTimeout(checkCookie, 1500);
