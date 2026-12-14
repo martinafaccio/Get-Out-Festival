@@ -1,4 +1,3 @@
-// Dropdown menu: open and close it with the Menu button
 const dropdown = document.querySelector('.dropdown');
 const dropBtn = document.querySelector('.drop-btn');
 
@@ -8,7 +7,6 @@ if (dropBtn) {
   });
 }
 
-// Registration form (demo): show a message instead of sending the data
 const form = document.querySelector('#registration-form');
 const message = document.querySelector('#form-message');
 
@@ -20,3 +18,4 @@ if (form) {
     form.reset();
   });
 }
+
